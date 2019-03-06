@@ -1,6 +1,6 @@
 # Sistema de Autenticación API Rest con Laravel 5.7
 
-Este tiempo he estado desarrollando aplicaciones y servicios que permitan generar conectividad entre éstas. En una de las muchísimas lecturas y recopilación de posibilidades, me encontré con una serie de publicaciones (excelentemente bien escritas por [Alfredo Barron](https://medium.com/@alfredobarron) a quién recomiendo leer y seguir) que permiten, de una forma simple y directa, comenzar con el mundo API Rest con Laravel.
+Este tiempo he estado desarrollando aplicaciones y servicios que permitan generar conectividad entre sí. Razón por la cual me he dado cuenta que nada es lo que parece, y lo que se encuentra a veces no es lo que esperas, lo que me obligo a la escritura de esta serie de pasos que de una forma simple y directa, te llevan de la mano en el mundo API Rest con Laravel.
 
 ## 1. Partir con una instalación fresca y nueva de laravel
 
@@ -10,7 +10,7 @@ Para ello, entendiendo que ya manejas algo del framework y su documentación [m�
 composer create-project --prefer-dist laravel/laravel rest-api-doc "5.7.*"
 ```
 
-Puedes escoger el nombre que quieras… en este caso utilizaremos “my-api-rest” por ser muy descriptivo ;)
+Puedes escoger el nombre que quieras… en este caso utilizaremos `rest-api-doc` por ser muy descriptivo ;)
 
 Recuerda que ahora debes ingresar a tu aplicación y configurar las variables de entorno (.env).
 
@@ -40,13 +40,13 @@ Caches cleared successfully!
 
 Una ves hecho esto podemos estar seguros que nuestro namespace quedara de la manera siguiente: `namespace IntelGUA\Http\Controllers`.
 
-Debemos tomar en cuenta tambien que Laravel por defecto los modelos los trae en la raiz de la carpeta `app\` por lo que para mantener un orden basado en estandares es necesario crear en la raiz de dicha carpeta, una carpeta de nombre `Models\` y depositar el model `User` en dicha carpeta y todos los modelos que crearemos en adelante deben estar en dicha carpeta, para ello debemos hacer uso del comando `php artisan make:model` de la siguiente forma:
+Debemos tomar en cuenta también que Laravel por defecto los modelos los trae en la raíz de la carpeta `app\` por lo que para mantener un orden basado en estándares es necesario crear en la raíz de dicha carpeta, una carpeta de nombre `Models\` y depositar el model `User` en dicha carpeta y todos los modelos que crearemos en adelante deben estar en dicha carpeta, para ello debemos hacer uso del comando `php artisan make:model` de la siguiente forma:
 
 ```bash
 php artisan make:model Models\<TuModelo>
 ```
 
-> **NOTA**: como se movio de lugar el model `User`, se deben actualizar todos los lugares en los que se hace referencia a el tomando en cuenta que se cambio el namespace.
+> **NOTA**: como se movió de lugar el model `User`, se deben actualizar todos los lugares en los que se hace referencia a él tomando en cuenta que se cambio el namespace.
 
 ## 3. Instala el paquete de autenticación API — Passport
 
